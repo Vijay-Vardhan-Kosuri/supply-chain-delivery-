@@ -99,6 +99,9 @@ class LoginHistory(models.Model):
 
     class Meta:
         ordering = ["-timestamp"]
+        indexes = [
+            models.Index(fields=["email_attempted", "success", "-timestamp"], name="idx_login_email_ok_ts"),
+        ]
 
 
 class PasswordResetToken(models.Model):
