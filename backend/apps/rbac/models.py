@@ -53,6 +53,9 @@ class UserRole(models.Model):
 
     class Meta:
         unique_together = ("user", "role")
+        indexes = [
+            models.Index(fields=["role", "assigned_at"], name="idx_userrole_role_dt"),
+        ]
 
     def __str__(self):
         return f"{self.user} -> {self.role.code}"
