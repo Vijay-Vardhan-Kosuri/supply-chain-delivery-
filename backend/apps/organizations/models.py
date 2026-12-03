@@ -45,6 +45,9 @@ class Branch(models.Model):
 
     class Meta:
         ordering = ["name"]
+        indexes = [
+            models.Index(fields=["organization", "region", "is_active"], name="idx_branch_org_reg_act"),
+        ]
 
     def __str__(self):
         return f"{self.name} ({self.city})"
