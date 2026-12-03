@@ -33,6 +33,9 @@ class Vehicle(models.Model):
 
     class Meta:
         ordering = ["registration_number"]
+        indexes = [
+            models.Index(fields=["region", "vehicle_type", "status"], name="idx_veh_reg_type_st"),
+        ]
 
     def __str__(self):
         return f"{self.registration_number} ({self.vehicle_type})"
