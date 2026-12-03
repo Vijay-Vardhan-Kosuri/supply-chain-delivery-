@@ -35,6 +35,9 @@ class DeliveryRoute(models.Model):
 
     class Meta:
         ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["status", "origin_region", "destination_region"], name="idx_route_st_orig_dest"),
+        ]
 
     def __str__(self):
         return f"{self.route_code}: {self.origin_city} -> {self.destination_city}"
