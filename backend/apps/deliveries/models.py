@@ -17,3 +17,6 @@ class DeliveryRecord(models.Model):
 
     class Meta:
         ordering = ["-scheduled_date", "-updated_at"]
+        indexes = [
+            models.Index(fields=["agent", "scheduled_date", "delivery_outcome"], name="idx_deliv_agent_dt_out"),
+        ]
