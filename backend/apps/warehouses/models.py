@@ -28,6 +28,9 @@ class Warehouse(models.Model):
 
     class Meta:
         ordering = ["name"]
+        indexes = [
+            models.Index(fields=["region", "warehouse_type", "is_active"], name="idx_wh_reg_type_act"),
+        ]
 
     def __str__(self):
         return f"{self.name} ({self.code})"
