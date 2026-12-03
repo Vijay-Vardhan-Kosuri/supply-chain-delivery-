@@ -1,0 +1,330 @@
+{
+  "task": "delivery_delay_prediction",
+  "best_model": "XGBClassifier",
+  "artifact_path": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\logisense-intelligence\\data_science\\models\\delivery_delay_classifier.joblib",
+  "train_rows": 2800,
+  "test_rows": 700,
+  "positive_rate_test": 0.6557,
+  "cleaning_report": {
+    "initial_rows": 3500,
+    "final_rows": 3500,
+    "duplicates_removed": 0,
+    "invalid_geo_rows_removed": 0
+  },
+  "split_strategy": "chronological_80_20",
+  "risk_thresholds": {
+    "low_max": 0.2,
+    "high_min": 0.43
+  },
+  "models_compared": [
+    {
+      "model_name": "LogisticRegression",
+      "accuracy": 0.7786,
+      "precision": 0.7794,
+      "recall": 0.9237,
+      "f1_score": 0.8455,
+      "roc_auc": 0.8609,
+      "calibrated_threshold": 0.25,
+      "confusion_matrix": {
+        "tn": 121,
+        "fp": 120,
+        "fn": 35,
+        "tp": 424
+      },
+      "feature_importance": [
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.1002
+        },
+        {
+          "feature": "route_distance_km",
+          "importance": 0.0841
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0808
+        },
+        {
+          "feature": "traffic_level_Low",
+          "importance": 0.0657
+        },
+        {
+          "feature": "priority_Economy",
+          "importance": 0.0576
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0539
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0494
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0482
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0459
+        },
+        {
+          "feature": "priority_Same-Day",
+          "importance": 0.0437
+        },
+        {
+          "feature": "weather_condition_Cloudy",
+          "importance": 0.0336
+        },
+        {
+          "feature": "priority_Express",
+          "importance": 0.0315
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.0309
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0307
+        },
+        {
+          "feature": "haversine_km",
+          "importance": 0.0306
+        }
+      ]
+    },
+    {
+      "model_name": "DecisionTreeClassifier",
+      "accuracy": 0.7729,
+      "precision": 0.7809,
+      "recall": 0.9085,
+      "f1_score": 0.8399,
+      "roc_auc": 0.8189,
+      "calibrated_threshold": 0.25,
+      "confusion_matrix": {
+        "tn": 124,
+        "fp": 117,
+        "fn": 42,
+        "tp": 417
+      },
+      "feature_importance": [
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.1589
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0966
+        },
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.0682
+        },
+        {
+          "feature": "priority_Same-Day",
+          "importance": 0.0638
+        },
+        {
+          "feature": "previous_attempts",
+          "importance": 0.0608
+        },
+        {
+          "feature": "priority_Economy",
+          "importance": 0.0597
+        },
+        {
+          "feature": "warehouse_processing_hrs",
+          "importance": 0.0491
+        },
+        {
+          "feature": "priority_Express",
+          "importance": 0.0471
+        },
+        {
+          "feature": "weight_kg",
+          "importance": 0.0413
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.0379
+        },
+        {
+          "feature": "priority_Standard",
+          "importance": 0.0376
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0372
+        },
+        {
+          "feature": "historical_corridor_delay_rate",
+          "importance": 0.0321
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0263
+        },
+        {
+          "feature": "route_distance_km",
+          "importance": 0.0262
+        }
+      ]
+    },
+    {
+      "model_name": "RandomForestClassifier",
+      "accuracy": 0.8029,
+      "precision": 0.8178,
+      "recall": 0.8998,
+      "f1_score": 0.8568,
+      "roc_auc": 0.8581,
+      "calibrated_threshold": 0.425,
+      "confusion_matrix": {
+        "tn": 149,
+        "fp": 92,
+        "fn": 46,
+        "tp": 413
+      },
+      "feature_importance": [
+        {
+          "feature": "historical_corridor_delay_rate",
+          "importance": 0.0706
+        },
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.06
+        },
+        {
+          "feature": "warehouse_processing_hrs",
+          "importance": 0.0566
+        },
+        {
+          "feature": "haversine_km",
+          "importance": 0.0561
+        },
+        {
+          "feature": "route_distance_km",
+          "importance": 0.0535
+        },
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.0504
+        },
+        {
+          "feature": "priority_Economy",
+          "importance": 0.0439
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0415
+        },
+        {
+          "feature": "volume_cm3",
+          "importance": 0.0384
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0383
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0383
+        },
+        {
+          "feature": "previous_attempts",
+          "importance": 0.0367
+        },
+        {
+          "feature": "priority_Express",
+          "importance": 0.0367
+        },
+        {
+          "feature": "weight_kg",
+          "importance": 0.0346
+        },
+        {
+          "feature": "log_weight_kg",
+          "importance": 0.0342
+        }
+      ]
+    },
+    {
+      "model_name": "XGBClassifier",
+      "accuracy": 0.79,
+      "precision": 0.7786,
+      "recall": 0.9499,
+      "f1_score": 0.8557,
+      "roc_auc": 0.8702,
+      "calibrated_threshold": 0.25,
+      "confusion_matrix": {
+        "tn": 117,
+        "fp": 124,
+        "fn": 23,
+        "tp": 436
+      },
+      "feature_importance": [
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.1349
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0953
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.053
+        },
+        {
+          "feature": "priority_Same-Day",
+          "importance": 0.045
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0435
+        },
+        {
+          "feature": "priority_Standard",
+          "importance": 0.0415
+        },
+        {
+          "feature": "priority_Economy",
+          "importance": 0.041
+        },
+        {
+          "feature": "priority_Express",
+          "importance": 0.0367
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0361
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0357
+        },
+        {
+          "feature": "traffic_level_Low",
+          "importance": 0.0355
+        },
+        {
+          "feature": "previous_attempts",
+          "importance": 0.035
+        },
+        {
+          "feature": "destination_region_South",
+          "importance": 0.0271
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0252
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0242
+        }
+      ]
+    }
+  ],
+  "trained_at": "2026-12-02T12:23:14.595957Z"
+}

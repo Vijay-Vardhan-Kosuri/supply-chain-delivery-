@@ -1,0 +1,656 @@
+{
+  "task": "delivery_time_prediction",
+  "best_model": "GradientBoostingRegressor",
+  "artifact_path": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\logisense-intelligence\\data_science\\models\\delivery_time_regressor.joblib",
+  "train_rows": 2800,
+  "test_rows": 700,
+  "cleaning_report": {
+    "initial_rows": 3500,
+    "final_rows": 3500,
+    "duplicates_removed": 0,
+    "invalid_geo_rows_removed": 0
+  },
+  "split_strategy": "chronological_80_20",
+  "uncertainty_calibration": {
+    "method": "Empirical validation residual quantiles (10th to 90th percentile)",
+    "residual_q10_hrs": -7.566,
+    "residual_q90_hrs": 9.53
+  },
+  "models_compared": [
+    {
+      "model_name": "LinearRegression",
+      "mae_hrs": 6.0988,
+      "rmse_hrs": 8.1347,
+      "r2_score": 0.878,
+      "feature_importance": [
+        {
+          "feature": "route_distance_km",
+          "importance": 0.1962
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0928
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0731
+        },
+        {
+          "feature": "traffic_level_Low",
+          "importance": 0.0721
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0534
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.051
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.0449
+        },
+        {
+          "feature": "weather_condition_Cloudy",
+          "importance": 0.0434
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0401
+        },
+        {
+          "feature": "warehouse_processing_hrs",
+          "importance": 0.029
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0242
+        },
+        {
+          "feature": "priority_Economy",
+          "importance": 0.0225
+        },
+        {
+          "feature": "destination_region_South",
+          "importance": 0.0224
+        },
+        {
+          "feature": "vehicle_type_Heavy Linehaul",
+          "importance": 0.0196
+        },
+        {
+          "feature": "origin_region_East",
+          "importance": 0.0188
+        }
+      ]
+    },
+    {
+      "model_name": "RandomForestRegressor",
+      "mae_hrs": 5.7974,
+      "rmse_hrs": 8.2052,
+      "r2_score": 0.8759,
+      "feature_importance": [
+        {
+          "feature": "haversine_km",
+          "importance": 0.4509
+        },
+        {
+          "feature": "route_distance_km",
+          "importance": 0.3453
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0242
+        },
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.0206
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0175
+        },
+        {
+          "feature": "warehouse_processing_hrs",
+          "importance": 0.0171
+        },
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.0151
+        },
+        {
+          "feature": "historical_corridor_delay_rate",
+          "importance": 0.0147
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0133
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0089
+        },
+        {
+          "feature": "dispatch_hour",
+          "importance": 0.0073
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0068
+        },
+        {
+          "feature": "previous_attempts",
+          "importance": 0.0065
+        },
+        {
+          "feature": "volume_cm3",
+          "importance": 0.0057
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.005
+        }
+      ]
+    },
+    {
+      "model_name": "GradientBoostingRegressor",
+      "mae_hrs": 5.1254,
+      "rmse_hrs": 7.0398,
+      "r2_score": 0.9086,
+      "feature_importance": [
+        {
+          "feature": "route_distance_km",
+          "importance": 0.4485
+        },
+        {
+          "feature": "haversine_km",
+          "importance": 0.2953
+        },
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.078
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0257
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0244
+        },
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.0167
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.0155
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.015
+        },
+        {
+          "feature": "warehouse_processing_hrs",
+          "importance": 0.0138
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0114
+        },
+        {
+          "feature": "previous_attempts",
+          "importance": 0.0082
+        },
+        {
+          "feature": "historical_corridor_delay_rate",
+          "importance": 0.0078
+        },
+        {
+          "feature": "traffic_level_Low",
+          "importance": 0.0068
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.0059
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0044
+        }
+      ]
+    },
+    {
+      "model_name": "XGBRegressor",
+      "mae_hrs": 5.2978,
+      "rmse_hrs": 7.3075,
+      "r2_score": 0.9015,
+      "feature_importance": [
+        {
+          "feature": "route_distance_km",
+          "importance": 0.178
+        },
+        {
+          "feature": "haversine_km",
+          "importance": 0.148
+        },
+        {
+          "feature": "destination_region_East",
+          "importance": 0.0779
+        },
+        {
+          "feature": "traffic_level_Severe",
+          "importance": 0.0656
+        },
+        {
+          "feature": "is_peak_hour",
+          "importance": 0.0649
+        },
+        {
+          "feature": "expected_duration_hrs",
+          "importance": 0.0573
+        },
+        {
+          "feature": "traffic_level_High",
+          "importance": 0.053
+        },
+        {
+          "feature": "weather_condition_Heavy Rain",
+          "importance": 0.0434
+        },
+        {
+          "feature": "weather_condition_Dense Fog",
+          "importance": 0.0407
+        },
+        {
+          "feature": "traffic_level_Moderate",
+          "importance": 0.0319
+        },
+        {
+          "feature": "traffic_level_Low",
+          "importance": 0.0282
+        },
+        {
+          "feature": "weather_condition_Clear",
+          "importance": 0.0187
+        },
+        {
+          "feature": "vehicle_type_Light Truck",
+          "importance": 0.0147
+        },
+        {
+          "feature": "vehicle_type_Heavy Linehaul",
+          "importance": 0.0135
+        },
+        {
+          "feature": "origin_region_East",
+          "importance": 0.0134
+        }
+      ]
+    }
+  ],
+  "actual_vs_predicted_sample": [
+    {
+      "shipment_id": "SYN-SHP-102799",
+      "actual_hrs": 52.01,
+      "predicted_hrs": 51.65,
+      "expected_sla_hrs": 39.4
+    },
+    {
+      "shipment_id": "SYN-SHP-102812",
+      "actual_hrs": 70.86,
+      "predicted_hrs": 67.86,
+      "expected_sla_hrs": 41.25
+    },
+    {
+      "shipment_id": "SYN-SHP-102823",
+      "actual_hrs": 15.47,
+      "predicted_hrs": 14.94,
+      "expected_sla_hrs": 17.24
+    },
+    {
+      "shipment_id": "SYN-SHP-102835",
+      "actual_hrs": 56.34,
+      "predicted_hrs": 54.44,
+      "expected_sla_hrs": 48.8
+    },
+    {
+      "shipment_id": "SYN-SHP-102847",
+      "actual_hrs": 3.14,
+      "predicted_hrs": 4.22,
+      "expected_sla_hrs": 3.4
+    },
+    {
+      "shipment_id": "SYN-SHP-102859",
+      "actual_hrs": 68.34,
+      "predicted_hrs": 57.41,
+      "expected_sla_hrs": 43.24
+    },
+    {
+      "shipment_id": "SYN-SHP-102871",
+      "actual_hrs": 57.14,
+      "predicted_hrs": 41.05,
+      "expected_sla_hrs": 27.9
+    },
+    {
+      "shipment_id": "SYN-SHP-102882",
+      "actual_hrs": 50.25,
+      "predicted_hrs": 45.97,
+      "expected_sla_hrs": 34.59
+    },
+    {
+      "shipment_id": "SYN-SHP-102894",
+      "actual_hrs": 36.11,
+      "predicted_hrs": 35.51,
+      "expected_sla_hrs": 32.43
+    },
+    {
+      "shipment_id": "SYN-SHP-102906",
+      "actual_hrs": 52.38,
+      "predicted_hrs": 57.31,
+      "expected_sla_hrs": 40.72
+    },
+    {
+      "shipment_id": "SYN-SHP-102917",
+      "actual_hrs": 77.67,
+      "predicted_hrs": 70.07,
+      "expected_sla_hrs": 52.85
+    },
+    {
+      "shipment_id": "SYN-SHP-102930",
+      "actual_hrs": 46.74,
+      "predicted_hrs": 55.56,
+      "expected_sla_hrs": 60.41
+    },
+    {
+      "shipment_id": "SYN-SHP-102942",
+      "actual_hrs": 24.47,
+      "predicted_hrs": 24.89,
+      "expected_sla_hrs": 17.49
+    },
+    {
+      "shipment_id": "SYN-SHP-102954",
+      "actual_hrs": 60.47,
+      "predicted_hrs": 50.72,
+      "expected_sla_hrs": 38.76
+    },
+    {
+      "shipment_id": "SYN-SHP-102966",
+      "actual_hrs": 41.5,
+      "predicted_hrs": 36.19,
+      "expected_sla_hrs": 25.17
+    },
+    {
+      "shipment_id": "SYN-SHP-102977",
+      "actual_hrs": 33.53,
+      "predicted_hrs": 39.43,
+      "expected_sla_hrs": 33.77
+    },
+    {
+      "shipment_id": "SYN-SHP-102990",
+      "actual_hrs": 52.4,
+      "predicted_hrs": 49.82,
+      "expected_sla_hrs": 51.98
+    },
+    {
+      "shipment_id": "SYN-SHP-103000",
+      "actual_hrs": 42.24,
+      "predicted_hrs": 32.42,
+      "expected_sla_hrs": 27.56
+    },
+    {
+      "shipment_id": "SYN-SHP-103012",
+      "actual_hrs": 3.49,
+      "predicted_hrs": 4.04,
+      "expected_sla_hrs": 3.45
+    },
+    {
+      "shipment_id": "SYN-SHP-103025",
+      "actual_hrs": 14.53,
+      "predicted_hrs": 13.64,
+      "expected_sla_hrs": 12.51
+    },
+    {
+      "shipment_id": "SYN-SHP-103036",
+      "actual_hrs": 10.75,
+      "predicted_hrs": 13.03,
+      "expected_sla_hrs": 3.25
+    },
+    {
+      "shipment_id": "SYN-SHP-103047",
+      "actual_hrs": 31.91,
+      "predicted_hrs": 30.22,
+      "expected_sla_hrs": 21.67
+    },
+    {
+      "shipment_id": "SYN-SHP-103060",
+      "actual_hrs": 8.84,
+      "predicted_hrs": 2.5,
+      "expected_sla_hrs": 2.62
+    },
+    {
+      "shipment_id": "SYN-SHP-103072",
+      "actual_hrs": 48.7,
+      "predicted_hrs": 49.94,
+      "expected_sla_hrs": 29.91
+    },
+    {
+      "shipment_id": "SYN-SHP-103084",
+      "actual_hrs": 53.06,
+      "predicted_hrs": 57.14,
+      "expected_sla_hrs": 40.06
+    },
+    {
+      "shipment_id": "SYN-SHP-103096",
+      "actual_hrs": 54.84,
+      "predicted_hrs": 43.18,
+      "expected_sla_hrs": 37.68
+    },
+    {
+      "shipment_id": "SYN-SHP-103108",
+      "actual_hrs": 25.03,
+      "predicted_hrs": 21.96,
+      "expected_sla_hrs": 17.48
+    },
+    {
+      "shipment_id": "SYN-SHP-103119",
+      "actual_hrs": 49.51,
+      "predicted_hrs": 48.6,
+      "expected_sla_hrs": 38.19
+    },
+    {
+      "shipment_id": "SYN-SHP-103132",
+      "actual_hrs": 27.51,
+      "predicted_hrs": 34.9,
+      "expected_sla_hrs": 32.51
+    },
+    {
+      "shipment_id": "SYN-SHP-103143",
+      "actual_hrs": 41.18,
+      "predicted_hrs": 39.29,
+      "expected_sla_hrs": 36.31
+    },
+    {
+      "shipment_id": "SYN-SHP-103155",
+      "actual_hrs": 48.36,
+      "predicted_hrs": 41.97,
+      "expected_sla_hrs": 26.79
+    },
+    {
+      "shipment_id": "SYN-SHP-103167",
+      "actual_hrs": 92.42,
+      "predicted_hrs": 81.69,
+      "expected_sla_hrs": 54.91
+    },
+    {
+      "shipment_id": "SYN-SHP-103179",
+      "actual_hrs": 51.21,
+      "predicted_hrs": 49.95,
+      "expected_sla_hrs": 30.35
+    },
+    {
+      "shipment_id": "SYN-SHP-103190",
+      "actual_hrs": 52.92,
+      "predicted_hrs": 59.2,
+      "expected_sla_hrs": 49.11
+    },
+    {
+      "shipment_id": "SYN-SHP-103203",
+      "actual_hrs": 70.38,
+      "predicted_hrs": 54.63,
+      "expected_sla_hrs": 52.04
+    },
+    {
+      "shipment_id": "SYN-SHP-103214",
+      "actual_hrs": 31.93,
+      "predicted_hrs": 38.6,
+      "expected_sla_hrs": 28.98
+    },
+    {
+      "shipment_id": "SYN-SHP-103227",
+      "actual_hrs": 22.23,
+      "predicted_hrs": 25.37,
+      "expected_sla_hrs": 17.9
+    },
+    {
+      "shipment_id": "SYN-SHP-103238",
+      "actual_hrs": 42.27,
+      "predicted_hrs": 47.69,
+      "expected_sla_hrs": 32.85
+    },
+    {
+      "shipment_id": "SYN-SHP-103249",
+      "actual_hrs": 52.83,
+      "predicted_hrs": 57.27,
+      "expected_sla_hrs": 40.82
+    },
+    {
+      "shipment_id": "SYN-SHP-103262",
+      "actual_hrs": 14.54,
+      "predicted_hrs": 16.22,
+      "expected_sla_hrs": 20.02
+    },
+    {
+      "shipment_id": "SYN-SHP-103273",
+      "actual_hrs": 23.8,
+      "predicted_hrs": 27.31,
+      "expected_sla_hrs": 24.03
+    },
+    {
+      "shipment_id": "SYN-SHP-103285",
+      "actual_hrs": 36.84,
+      "predicted_hrs": 48.59,
+      "expected_sla_hrs": 38.72
+    },
+    {
+      "shipment_id": "SYN-SHP-103297",
+      "actual_hrs": 37.27,
+      "predicted_hrs": 44.25,
+      "expected_sla_hrs": 50.73
+    },
+    {
+      "shipment_id": "SYN-SHP-103308",
+      "actual_hrs": 37.46,
+      "predicted_hrs": 39.38,
+      "expected_sla_hrs": 35.82
+    },
+    {
+      "shipment_id": "SYN-SHP-103320",
+      "actual_hrs": 16.68,
+      "predicted_hrs": 17.51,
+      "expected_sla_hrs": 18.06
+    },
+    {
+      "shipment_id": "SYN-SHP-103333",
+      "actual_hrs": 40.17,
+      "predicted_hrs": 39.49,
+      "expected_sla_hrs": 42.54
+    },
+    {
+      "shipment_id": "SYN-SHP-103344",
+      "actual_hrs": 40.57,
+      "predicted_hrs": 37.58,
+      "expected_sla_hrs": 39.51
+    },
+    {
+      "shipment_id": "SYN-SHP-103356",
+      "actual_hrs": 2.23,
+      "predicted_hrs": 2.48,
+      "expected_sla_hrs": 2.5
+    },
+    {
+      "shipment_id": "SYN-SHP-103368",
+      "actual_hrs": 34.61,
+      "predicted_hrs": 28.32,
+      "expected_sla_hrs": 26.72
+    },
+    {
+      "shipment_id": "SYN-SHP-103380",
+      "actual_hrs": 10.07,
+      "predicted_hrs": 10.36,
+      "expected_sla_hrs": 14.83
+    },
+    {
+      "shipment_id": "SYN-SHP-103392",
+      "actual_hrs": 27.46,
+      "predicted_hrs": 27.78,
+      "expected_sla_hrs": 24.05
+    },
+    {
+      "shipment_id": "SYN-SHP-103404",
+      "actual_hrs": 60.83,
+      "predicted_hrs": 55.01,
+      "expected_sla_hrs": 55.77
+    },
+    {
+      "shipment_id": "SYN-SHP-103416",
+      "actual_hrs": 50.31,
+      "predicted_hrs": 48.09,
+      "expected_sla_hrs": 36.13
+    },
+    {
+      "shipment_id": "SYN-SHP-103427",
+      "actual_hrs": 64.51,
+      "predicted_hrs": 73.12,
+      "expected_sla_hrs": 50.15
+    },
+    {
+      "shipment_id": "SYN-SHP-103439",
+      "actual_hrs": 23.28,
+      "predicted_hrs": 28.11,
+      "expected_sla_hrs": 31.7
+    },
+    {
+      "shipment_id": "SYN-SHP-103452",
+      "actual_hrs": 20.47,
+      "predicted_hrs": 15.97,
+      "expected_sla_hrs": 18.32
+    },
+    {
+      "shipment_id": "SYN-SHP-103464",
+      "actual_hrs": 15.75,
+      "predicted_hrs": 20.24,
+      "expected_sla_hrs": 18.89
+    },
+    {
+      "shipment_id": "SYN-SHP-103475",
+      "actual_hrs": 1.0,
+      "predicted_hrs": 1.67,
+      "expected_sla_hrs": 1.55
+    },
+    {
+      "shipment_id": "SYN-SHP-103486",
+      "actual_hrs": 23.69,
+      "predicted_hrs": 38.28,
+      "expected_sla_hrs": 39.51
+    },
+    {
+      "shipment_id": "SYN-SHP-103499",
+      "actual_hrs": 38.4,
+      "predicted_hrs": 37.04,
+      "expected_sla_hrs": 38.65
+    }
+  ],
+  "trained_at": "2026-12-02T12:23:09.210307Z"
+}

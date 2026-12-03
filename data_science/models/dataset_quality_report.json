@@ -1,0 +1,335 @@
+{
+  "is_valid": true,
+  "errors": [],
+  "row_count": 3500,
+  "column_count": 31,
+  "columns": [
+    "shipment_id",
+    "origin_hub",
+    "origin_city",
+    "origin_region",
+    "origin_lat",
+    "origin_lon",
+    "destination_hub",
+    "destination_city",
+    "destination_region",
+    "destination_lat",
+    "destination_lon",
+    "route_distance_km",
+    "actual_route_km",
+    "weight_kg",
+    "volume_cm3",
+    "priority",
+    "vehicle_type",
+    "warehouse_id",
+    "delivery_agent_id",
+    "dispatch_timestamp",
+    "pickup_timestamp",
+    "delivery_timestamp",
+    "warehouse_processing_hrs",
+    "previous_attempts",
+    "weather_condition",
+    "traffic_level",
+    "expected_duration_hrs",
+    "actual_duration_hrs",
+    "is_delayed",
+    "delivery_status",
+    "is_synthetic"
+  ],
+  "dtypes": {
+    "shipment_id": "str",
+    "origin_hub": "str",
+    "origin_city": "str",
+    "origin_region": "str",
+    "origin_lat": "float64",
+    "origin_lon": "float64",
+    "destination_hub": "str",
+    "destination_city": "str",
+    "destination_region": "str",
+    "destination_lat": "float64",
+    "destination_lon": "float64",
+    "route_distance_km": "float64",
+    "actual_route_km": "float64",
+    "weight_kg": "float64",
+    "volume_cm3": "float64",
+    "priority": "str",
+    "vehicle_type": "str",
+    "warehouse_id": "str",
+    "delivery_agent_id": "str",
+    "dispatch_timestamp": "str",
+    "pickup_timestamp": "str",
+    "delivery_timestamp": "str",
+    "warehouse_processing_hrs": "float64",
+    "previous_attempts": "int64",
+    "weather_condition": "str",
+    "traffic_level": "str",
+    "expected_duration_hrs": "float64",
+    "actual_duration_hrs": "float64",
+    "is_delayed": "int64",
+    "delivery_status": "str",
+    "is_synthetic": "bool"
+  },
+  "missing_summary": {
+    "shipment_id": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "origin_hub": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "origin_city": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "origin_region": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "origin_lat": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "origin_lon": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "destination_hub": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "destination_city": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "destination_region": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "destination_lat": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "destination_lon": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "route_distance_km": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "actual_route_km": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "weight_kg": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "volume_cm3": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "priority": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "vehicle_type": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "warehouse_id": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "delivery_agent_id": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "dispatch_timestamp": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "pickup_timestamp": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "delivery_timestamp": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "warehouse_processing_hrs": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "previous_attempts": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "weather_condition": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "traffic_level": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "expected_duration_hrs": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "actual_duration_hrs": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "is_delayed": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "delivery_status": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "is_synthetic": {
+      "count": 0,
+      "percentage": 0.0
+    }
+  },
+  "duplicate_rows": 0,
+  "duplicate_shipment_ids": 0,
+  "outliers": {
+    "origin_lat": {
+      "q1": 17.449,
+      "q3": 26.774,
+      "lower_bound": 3.461,
+      "upper_bound": 40.762,
+      "outlier_count": 0,
+      "min": 12.859,
+      "max": 28.742,
+      "mean": 21.709,
+      "std": 5.231
+    },
+    "origin_lon": {
+      "q1": 75.72,
+      "q3": 81.016,
+      "lower_bound": 67.776,
+      "upper_bound": 88.96,
+      "outlier_count": 296,
+      "min": 72.447,
+      "max": 91.83,
+      "mean": 79.597,
+      "std": 5.825
+    },
+    "destination_lat": {
+      "q1": 18.395,
+      "q3": 26.724,
+      "lower_bound": 5.902,
+      "upper_bound": 39.217,
+      "outlier_count": 0,
+      "min": 12.776,
+      "max": 28.806,
+      "mean": 21.768,
+      "std": 5.213
+    },
+    "destination_lon": {
+      "q1": 75.655,
+      "q3": 84.986,
+      "lower_bound": 61.657,
+      "upper_bound": 98.984,
+      "outlier_count": 0,
+      "min": 72.388,
+      "max": 91.939,
+      "mean": 79.564,
+      "std": 5.813
+    },
+    "route_distance_km": {
+      "q1": 692.585,
+      "q3": 1884.477,
+      "lower_bound": -1095.254,
+      "upper_bound": 3672.316,
+      "outlier_count": 0,
+      "min": 3.87,
+      "max": 2855.57,
+      "mean": 1325.235,
+      "std": 713.039
+    },
+    "actual_route_km": {
+      "q1": 734.33,
+      "q3": 1965.112,
+      "lower_bound": -1111.844,
+      "upper_bound": 3811.286,
+      "outlier_count": 0,
+      "min": 3.93,
+      "max": 3288.7,
+      "mean": 1386.734,
+      "std": 753.131
+    },
+    "weight_kg": {
+      "q1": 9.6,
+      "q3": 47.94,
+      "lower_bound": -47.91,
+      "upper_bound": 105.45,
+      "outlier_count": 307,
+      "min": 0.5,
+      "max": 1851.14,
+      "mean": 41.455,
+      "std": 66.866
+    },
+    "volume_cm3": {
+      "q1": 27279.1,
+      "q3": 138475.2,
+      "lower_bound": -139515.05,
+      "upper_bound": 305269.35,
+      "outlier_count": 322,
+      "min": 1162.6,
+      "max": 6180963.3,
+      "mean": 123846.713,
+      "std": 207399.707
+    },
+    "warehouse_processing_hrs": {
+      "q1": 1.35,
+      "q3": 2.47,
+      "lower_bound": -0.33,
+      "upper_bound": 4.15,
+      "outlier_count": 16,
+      "min": 0.4,
+      "max": 4.65,
+      "mean": 1.946,
+      "std": 0.782
+    },
+    "previous_attempts": {
+      "q1": 0.0,
+      "q3": 0.0,
+      "lower_bound": 0.0,
+      "upper_bound": 0.0,
+      "outlier_count": 568,
+      "min": 0.0,
+      "max": 2.0,
+      "mean": 0.203,
+      "std": 0.493
+    },
+    "expected_duration_hrs": {
+      "q1": 20.428,
+      "q3": 43.255,
+      "lower_bound": -13.814,
+      "upper_bound": 77.496,
+      "outlier_count": 2,
+      "min": 1.5,
+      "max": 79.94,
+      "mean": 32.332,
+      "std": 15.683
+    },
+    "actual_duration_hrs": {
+      "q1": 22.898,
+      "q3": 52.633,
+      "lower_bound": -21.705,
+      "upper_bound": 97.235,
+      "outlier_count": 53,
+      "min": 1.0,
+      "max": 135.57,
+      "mean": 39.239,
+      "std": 22.707
+    }
+  },
+  "quality_score": 100.0
+}
